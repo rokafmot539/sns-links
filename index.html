@@ -22,12 +22,13 @@
 // 주소가 비어 있는 버튼은 준비 중으로 표시됩니다.
 const channels = [
  {group:"contact", style:"primary", icon:"WEB", title:"학교 공식 홈페이지", desc:"교육과정 및 모집 안내", url:"https://www.kb.co.kr/"},
- {group:"contact", style:"kakao", icon:"톡", title:"카카오톡 상담", desc:"수강 및 입학 문의", url:"https://pf.kakao.com/_mYSjj"},
+ {group:"contact", style:"kakao", icon:"톡", title:"카카오톡 상담", desc:"수강 및 입학 문의", url:"https://pf.kakao.com/_mYSjj/chat"},
  {group:"contact", style:"", icon:"TEL", title:"전화 상담", desc:"054-272-2828", url:"tel:0542722828"},
- {group:"social", style:"instagram", icon:"IG", title:"인스타그램", desc:"교육 현장과 릴스", url:""},
- {group:"social", style:"naver", icon:"BLOG", title:"네이버 블로그", desc:"교육과정 상세 소식", url:""},
- {group:"social", style:"youtube", icon:"▶", title:"유튜브", desc:"실습 영상과 쇼츠", url:""},
- {group:"social", style:"daangn", icon:"당근", title:"당근", desc:"포항 지역 교육 소식", url:""}
+ {group:"social", style:"instagram", icon:"IG", title:"인스타그램", desc:"교육 현장과 일상", url:"https://www.instagram.com/o542722828/"},
+ {group:"social", style:"naver", icon:"BLOG", title:"네이버 블로그", desc:"교육과정 상세 소식", url:"https://blog.naver.com/kbblog"},
+ {group:"social", style:"youtube", icon:"▶", title:"유튜브", desc:"영상과 쇼츠", url:"https://www.youtube.com/@KBVItube"},
+ {group:"social", style:"daangn", icon:"당근", title:"당근", desc:"포항 지역 교육 소식", url:"경북직업전문학교
+https://www.daangn.com/kr/local-profile/wvgpgyye8heb/?referrer=share"}
 ];
 for(const c of channels){
  const item=document.createElement(c.url?'a':'div'); item.className='link '+c.style+(c.url?'':' disabled');
