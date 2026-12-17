@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="경북직업전문학교 교육과정, SNS 소식 및 입학 상담 안내">
+<meta name="theme-color" content="#102b49">
+<title>경북직업전문학교 | 공식 채널 안내</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f7;color:#172c43;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;line-height:1.5}main{width:min(100%,520px);margin:auto;padding:26px 20px 36px}.hero{position:relative;overflow:hidden;background:linear-gradient(140deg,#102b49,#175879);color:white;border-radius:26px;padding:30px 24px 28px;box-shadow:0 12px 30px #173e6420}.hero:after{content:'';position:absolute;width:220px;height:220px;border:1px solid #ffffff25;border-radius:50%;right:-110px;top:-85px;box-shadow:0 0 0 24px #ffffff0b,0 0 0 48px #ffffff08;pointer-events:none}.brand{display:inline-flex;align-items:center;justify-content:center;border:1px solid #ffffff60;border-radius:14px;width:58px;height:58px;font-size:23px;font-weight:800;letter-spacing:-1px;background:#ffffff15}.eyebrow{font-size:12px;letter-spacing:.12em;color:#bce3ef;margin:17px 0 4px}h1{font-size:clamp(23px,6vw,31px);letter-spacing:-.055em;margin:0 0 10px}.tagline{font-size:15px;color:#dcecf4;margin:0}.section{font-size:13px;font-weight:750;color:#4c657a;margin:25px 4px 10px;letter-spacing:.025em}.links{display:grid;gap:10px}.link{display:flex;align-items:center;gap:13px;min-height:69px;padding:11px 15px;border:1px solid #dce5ed;background:#fff;color:#172c43;border-radius:16px;text-decoration:none;box-shadow:0 3px 9px #172c4307}.link:not(.disabled):hover{border-color:#80a8ca;transform:translateY(-1px)}.link:focus-visible{outline:3px solid #3b82c4;outline-offset:3px}.icon{height:42px;width:42px;border-radius:12px;display:grid;place-items:center;font-size:13px;letter-spacing:-.04em;font-weight:800;flex:none;background:#e4edf6;color:#175078}.label{flex:1;min-width:0}.label strong{display:block;font-size:15px;letter-spacing:-.03em}.label small{display:block;color:#52667a;font-size:12px;margin-top:2px}.arrow{font-size:22px;color:#6a8298}.primary{background:#174d72;color:white;border-color:#174d72}.primary .icon{background:#ffffff22;color:#fff}.primary .label small,.primary .arrow{color:#d9ebf7}.kakao .icon{background:#ffe45e;color:#392c04}.instagram .icon{background:#f8e3ef;color:#a52660}.youtube .icon{background:#ffebeb;color:#be2525}.naver .icon{background:#def6e9;color:#08743d}.daangn .icon{background:#ffeadc;color:#a94b09}.disabled{opacity:.62;box-shadow:none}.disabled .arrow{font-size:11px}footer{text-align:center;color:#536b80;font-size:12px;margin-top:25px}footer p{margin:5px 0}@media(prefers-reduced-motion:no-preference){.link{transition:transform .15s,border-color .15s}}
+</style>
+</head>
+<body>
+<main>
+<header class="hero"><div class="brand" aria-hidden="true">KB</div><p class="eyebrow">POHANG · VOCATIONAL TRAINING</p><h1>경북직업전문학교</h1><p class="tagline">배움이 내일을 바꾸는 도시<br>국비지원 교육 · 자격증 · 취업 상담</p></header>
+<h2 class="section">교육과정 및 입학 상담</h2><div class="links" id="contact"></div>
+<h2 class="section">학교 SNS 소식</h2><div class="links" id="social"></div>
+<footer><p>경북직업전문학교 · 대표전화 054-272-2828</p><p>© 경북직업전문학교</p></footer>
+</main>
+<script>
+// 아래 url: "" 사이에 각 공식 SNS 주소를 붙여 넣으세요.
+// 주소가 비어 있는 버튼은 준비 중으로 표시됩니다.
+const channels = [
+ {group:"contact", style:"primary", icon:"WEB", title:"학교 공식 홈페이지", desc:"교육과정 및 모집 안내", url:"https://www.kb.co.kr/"},
+ {group:"contact", style:"kakao", icon:"톡", title:"카카오톡 상담", desc:"수강 및 입학 문의", url:"https://pf.kakao.com/_mYSjj"},
+ {group:"contact", style:"", icon:"TEL", title:"전화 상담", desc:"054-272-2828", url:"tel:0542722828"},
+ {group:"social", style:"instagram", icon:"IG", title:"인스타그램", desc:"교육 현장과 릴스", url:""},
+ {group:"social", style:"naver", icon:"BLOG", title:"네이버 블로그", desc:"교육과정 상세 소식", url:""},
+ {group:"social", style:"youtube", icon:"▶", title:"유튜브", desc:"실습 영상과 쇼츠", url:""},
+ {group:"social", style:"daangn", icon:"당근", title:"당근", desc:"포항 지역 교육 소식", url:""}
+];
+for(const c of channels){
+ const item=document.createElement(c.url?'a':'div'); item.className='link '+c.style+(c.url?'':' disabled');
+ if(c.url){item.href=c.url;if(c.url.startsWith('https://')){item.target='_blank';item.rel='noopener noreferrer';}}
+ else{item.setAttribute('aria-disabled','true');}
+ const icon=document.createElement('span');icon.className='icon';icon.textContent=c.icon;icon.setAttribute('aria-hidden','true');
+ const label=document.createElement('span');label.className='label';const title=document.createElement('strong');title.textContent=c.title;const desc=document.createElement('small');desc.textContent=c.desc;label.append(title,desc);
+ const arrow=document.createElement('span');arrow.className='arrow';arrow.textContent=c.url?'›':'준비 중';if(c.url)arrow.setAttribute('aria-hidden','true');
+ item.append(icon,label,arrow);document.getElementById(c.group).append(item);
+}
+</script>
+</body>
+</html>
