@@ -27,8 +27,7 @@ const channels = [
  {group:"social", style:"instagram", icon:"IG", title:"인스타그램", desc:"교육 현장과 일상", url:"https://www.instagram.com/o542722828/"},
  {group:"social", style:"naver", icon:"BLOG", title:"네이버 블로그", desc:"교육과정 상세 소식", url:"https://blog.naver.com/kbblog"},
  {group:"social", style:"youtube", icon:"▶", title:"유튜브", desc:"영상과 쇼츠", url:"https://www.youtube.com/@KBVItube"},
- {group:"social", style:"daangn", icon:"당근", title:"당근", desc:"포항 지역 교육 소식", url:"경북직업전문학교
-https://www.daangn.com/kr/local-profile/wvgpgyye8heb/?referrer=share"}
+ {group:"social", style:"daangn", icon:"당근", title:"당근", desc:"포항 지역 교육 소식", url:"https://www.daangn.com/kr/local-profile/wvgpgyye8heb/?referrer=share"}
 ];
 for(const c of channels){
  const item=document.createElement(c.url?'a':'div'); item.className='link '+c.style+(c.url?'':' disabled');
